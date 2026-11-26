@@ -32,8 +32,8 @@
     <div class="container advisory-bar__inner">
       <div class="advisory-bar__left">
         <span class="advisory-tag">Advisory</span>
-        <span>Lost crypto to a scam or suspicious recovery offer?</span>
-        <a href="#scam-check" class="advisory-link">Run the Recovery Offer Check</a>
+        <span>Lost crypto to fraud, theft, or an unauthorized drain?</span>
+        <a href="#open-case" class="advisory-link">Start a Confidential Case Review</a>
       </div>
       <div class="advisory-bar__right">
         <span>24/7 Incident Desk · 1-Business-Day Intake</span>
@@ -64,7 +64,6 @@
         <a href="#organizations">Expert Witness</a>
         <a href="#method">Method</a>
         <a href="#practices">Practices</a>
-        <a href="#scam-check">Scam Check</a>
         <a href="#team">People</a>
       </nav>
 
@@ -98,7 +97,6 @@
         <a href="#organizations">Expert Witness &amp; Organizations</a>
         <a href="#method">Forensic Method</a>
         <a href="#practices">Practices</a>
-        <a href="#scam-check">Check a Recovery Offer</a>
         <a href="#team">Our Team</a>
       </div>
       <div class="mobile-nav__actions">
@@ -130,8 +128,8 @@
                 <path d="M5 12h14M13 5l7 7-7 7"/>
               </svg>
             </a>
-            <a href="#scam-check" class="btn btn--secondary btn--lg" id="hero-scam-check">
-              Verify a Recovery Offer
+            <a href="#method" class="btn btn--secondary btn--lg" id="hero-method-link">
+              How a Case Runs
             </a>
           </div>
 
@@ -295,7 +293,7 @@
 
           <div class="hero__cta-row">
             <a href="#open-case" class="btn btn--brass" data-preset-type="individual">Open an Individual Case</a>
-            <a href="#scam-check" class="btn btn--ghost">Check a Recovery Offer</a>
+            <a href="#method" class="btn btn--ghost">See Our Forensic Process</a>
           </div>
 
           <div class="inline-links">
@@ -621,91 +619,9 @@
     </section>
 
     <!-- ====================================================================
-         INTERACTIVE SCAM DETECTOR — "Check a Recovery Offer"
-         ==================================================================== -->
-    <section class="section" id="scam-check">
-      <div class="container">
-        <p class="eyebrow">Victim Protection Tool</p>
-        <h2 class="section-title">
-          Been approached by a "crypto recovery" agent? <em>Check the offer first.</em>
-        </h2>
-        <p class="lead">
-          Secondary recovery scams target victims who have already lost funds. Select any traits present in an offer you received for an immediate forensic risk assessment.
-        </p>
-
-        <div class="scam-check-grid">
-          <div class="flag-list" id="scam-flags" role="group" aria-label="Recovery offer warning signs">
-            <label class="flag-item">
-              <input type="checkbox" value="35" data-flag-name="guaranteed" />
-              <span>
-                <span class="flag-item__title">Promises "100% guaranteed" or "instant" recovery</span>
-                <span class="flag-item__desc">No legitimate investigator, lawyer, or agency can guarantee recovery of stolen cryptocurrency.</span>
-              </span>
-            </label>
-
-            <label class="flag-item">
-              <input type="checkbox" value="40" data-flag-name="seed-or-remote" />
-              <span>
-                <span class="flag-item__title">Requests your seed phrase, private key, or remote desktop access (AnyDesk / TeamViewer)</span>
-                <span class="flag-item__desc">A forensic firm only ever needs public transaction hashes and wallet addresses—never private credentials.</span>
-              </span>
-            </label>
-
-            <label class="flag-item">
-              <input type="checkbox" value="35" data-flag-name="unlock-fee" />
-              <span>
-                <span class="flag-item__title">Claims your funds are "already located" and asks for a tax, gas, liquidity, or unlock deposit</span>
-                <span class="flag-item__desc">Classic advance-fee fraud. Real exchanges and courts never require you to send crypto to unlock seized funds.</span>
-              </span>
-            </label>
-
-            <label class="flag-item">
-              <input type="checkbox" value="30" data-flag-name="hack-back" />
-              <span>
-                <span class="flag-item__title">Claims to be an "ethical hacker" who will reverse blockchain transactions</span>
-                <span class="flag-item__desc">Confirmed blockchain transactions cannot be reversed by software or hackers—only via custodian freeze or legal order.</span>
-              </span>
-            </label>
-
-            <label class="flag-item">
-              <input type="checkbox" value="25" data-flag-name="dm-contact" />
-              <span>
-                <span class="flag-item__title">Contacted you unsolicited via Telegram, WhatsApp, Instagram, or X comments</span>
-                <span class="flag-item__desc">Reputable forensic practices never solicit victims in social media replies or encrypted chat apps.</span>
-              </span>
-            </label>
-
-            <label class="flag-item">
-              <input type="checkbox" value="25" data-flag-name="fake-domain" />
-              <span>
-                <span class="flag-item__title">Uses Gmail / ProtonMail or a lookalike domain instead of a verified corporate email</span>
-                <span class="flag-item__desc">Impersonators routinely clone real firm names while emailing from free or misspelled domains.</span>
-              </span>
-            </label>
-          </div>
-
-          <aside class="verdict-card" id="scam-verdict" aria-live="polite">
-            <div class="eyebrow" style="margin-bottom: 0.75rem;">Diagnostic Assessment</div>
-            <div class="verdict-meter" aria-hidden="true">
-              <div class="verdict-meter__fill" id="verdict-fill"></div>
-            </div>
-            <h3 class="verdict-level" id="verdict-title">Select any warning signs</h3>
-            <p class="verdict-copy" id="verdict-copy">
-              Check the items on the left that match messages, emails, or contracts you have received. We will evaluate the fraud likelihood and tell you what to do next.
-            </p>
-            <div class="hero__cta-row" style="margin-bottom: 0;">
-              <a href="#open-case" class="btn btn--brass btn--sm" id="verdict-cta">Speak With a Real Investigator</a>
-              <button type="button" class="btn btn--ghost btn--sm" id="reset-scam-check">Reset</button>
-            </div>
-          </aside>
-        </div>
-      </div>
-    </section>
-
-    <!-- ====================================================================
          TEAM / LEADERSHIP & HEADQUARTERS ETHOS
          ==================================================================== -->
-    <section class="section section--alt" id="team">
+    <section class="section" id="team">
       <div class="container">
         <p class="eyebrow">Leadership &amp; Principals</p>
         <h2 class="section-title">
@@ -866,7 +782,7 @@
     <!-- ====================================================================
          OPEN A CASE — Guided Confidential Intake & Traceability Triage
          ==================================================================== -->
-    <section class="section" id="open-case">
+    <section class="section section--alt" id="open-case">
       <div class="container intake-grid">
         <div class="reveal">
           <p class="eyebrow">Confidential Intake</p>
@@ -1049,7 +965,6 @@
           <h4>Firm &amp; Tools</h4>
           <ul>
             <li><a href="#method">Forensic Methodology</a></li>
-            <li><a href="#scam-check">Check a Recovery Offer</a></li>
             <li><a href="#team">Leadership</a></li>
             <li><button type="button" id="footer-portal-btn">Client Portal</button></li>
             <li><button type="button" id="footer-pgp-btn">PGP Public Key</button></li>

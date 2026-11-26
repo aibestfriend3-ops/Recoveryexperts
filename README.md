@@ -6,7 +6,6 @@ Production-ready static web application for an independent blockchain forensics,
 - **Interactive Multi-Chain Forensic Workbench**: Explore three anonymized case exhibits (Investment Fraud, Protocol Treasury Exploit, Hidden Assets in Litigation), inspect individual on-chain hops, review subpoena-recoverable records, and preview archival court exhibits.
 - **Live Wallet Watchlist & Actionability Matrix**: Interactive movement simulator and custodian attribution table distinguishing regulated exchanges/OTC desks from non-custodial routers.
 - **4-Stage Interactive Methodology**: Step-by-step walkthrough from confidential intake and multi-chain demixing to custodian attribution and Rule 26-ready courtroom evidence.
-- **Recovery Offer Scam Checker**: Interactive diagnostic tool helping victims identify secondary recovery scams before sending funds or credentials.
 - **Guided Confidential Case Intake & Triage**: Dynamic urgency/traceability readout, seed-phrase safety guardrail, and one-click structured intake dossier copy/download (`.txt`).
 - **Practice Area Deep-Dive Modals, Client Portal Preview, Live Global Office Clocks, and PGP Domain Verification**.
 

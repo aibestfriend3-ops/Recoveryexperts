@@ -1573,109 +1573,6 @@ button {
 }
 
 /* ==========================================================================
-   Interactive "Check a Recovery Offer" Scam Detector
-   ========================================================================== */
-.scam-check-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
-  gap: clamp(2rem, 4vw, 3.5rem);
-  margin-top: 2.5rem;
-  align-items: start;
-}
-
-.flag-list {
-  display: flex;
-  flex-direction: column;
-  gap: 0.65rem;
-}
-
-.flag-item {
-  display: flex;
-  align-items: flex-start;
-  gap: 0.9rem;
-  padding: 0.95rem 1.1rem;
-  background: var(--bg-basalt);
-  border: 1px solid var(--line-subtle);
-  border-radius: var(--radius-sm);
-  cursor: pointer;
-  transition: border-color var(--t-fast), background var(--t-fast);
-}
-
-.flag-item:hover {
-  border-color: var(--blue-hairline);
-  background: #ffffff;
-}
-
-.flag-item.is-checked {
-  border-color: hsla(356, 72%, 48%, 0.45);
-  background: var(--crimson-soft);
-}
-
-.flag-item input[type="checkbox"] {
-  margin-top: 0.2rem;
-  width: 17px;
-  height: 17px;
-  accent-color: var(--crimson);
-  flex-shrink: 0;
-  cursor: pointer;
-}
-
-.flag-item__title {
-  display: block;
-  font-size: 0.92rem;
-  font-weight: 600;
-  color: var(--ink-primary);
-  margin-bottom: 0.15rem;
-}
-
-.flag-item__desc {
-  display: block;
-  font-size: 0.82rem;
-  color: var(--ink-secondary);
-  line-height: 1.5;
-}
-
-.verdict-card {
-  position: sticky;
-  top: 96px;
-  background: #ffffff;
-  border: 1px solid var(--line-medium);
-  border-top: 3px solid var(--blue);
-  border-radius: var(--radius-lg);
-  padding: 1.75rem;
-  box-shadow: var(--shadow-panel);
-}
-
-.verdict-meter {
-  height: 7px;
-  background: hsl(216 32% 91%);
-  border-radius: 99px;
-  overflow: hidden;
-  margin: 1rem 0 1.25rem;
-}
-
-.verdict-meter__fill {
-  height: 100%;
-  width: 0%;
-  background: var(--emerald);
-  transition: width 320ms var(--ease-out), background 320ms var(--ease-out);
-}
-
-.verdict-level {
-  font-family: var(--font-serif);
-  font-size: 1.85rem;
-  line-height: 1.1;
-  margin: 0 0 0.7rem;
-}
-
-.verdict-copy {
-  font-size: 0.9rem;
-  color: var(--ink-secondary);
-  line-height: 1.6;
-  margin: 0 0 1.25rem;
-}
-
-/* ==========================================================================
    Team / Leadership & Global Command Desks (Navy Anchor Card)
    ========================================================================== */
 .team-grid {
@@ -2291,7 +2188,6 @@ button {
   .hero__grid,
   .split-grid,
   .method-grid,
-  .scam-check-grid,
   .intake-grid,
   .hq-banner {
     grid-template-columns: 1fr;

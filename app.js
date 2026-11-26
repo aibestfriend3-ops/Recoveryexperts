@@ -641,69 +641,7 @@
   renderMethodStage(0);
 
   /* ========================================================================
-     4. INTERACTIVE "CHECK A RECOVERY OFFER" SCAM DETECTOR
-     ======================================================================== */
-  const scamFlagsContainer = document.getElementById("scam-flags");
-  const verdictFill = document.getElementById("verdict-fill");
-  const verdictTitle = document.getElementById("verdict-title");
-  const verdictCopy = document.getElementById("verdict-copy");
-  const resetScamBtn = document.getElementById("reset-scam-check");
-
-  function updateScamVerdict() {
-    if (!scamFlagsContainer) return;
-    const boxes = Array.from(scamFlagsContainer.querySelectorAll('input[type="checkbox"]'));
-    let score = 0;
-    let checkedCount = 0;
-
-    boxes.forEach((box) => {
-      const label = box.closest(".flag-item");
-      if (box.checked) {
-        score += Number(box.value);
-        checkedCount += 1;
-        label.classList.add("is-checked");
-      } else {
-        label.classList.remove("is-checked");
-      }
-    });
-
-    const capped = Math.min(score, 100);
-    verdictFill.style.width = `${capped}%`;
-
-    if (checkedCount === 0) {
-      verdictFill.style.background = "var(--emerald)";
-      verdictTitle.textContent = "Select any warning signs";
-      verdictTitle.style.color = "var(--ink-primary)";
-      verdictCopy.textContent =
-        "Check the items on the left that match messages, emails, or contracts you have received. We will evaluate the fraud likelihood and tell you what to do next.";
-    } else if (capped < 40) {
-      verdictFill.style.background = "var(--amber)";
-      verdictTitle.textContent = "Elevated Risk — Verify Before Engaging";
-      verdictTitle.style.color = "var(--amber)";
-      verdictCopy.textContent =
-        "At least one major red flag is present. Do not send funds, documents, or crypto until you verify the firm's legal registration, corporate email domain, and independent court record.";
-    } else {
-      verdictFill.style.background = "var(--crimson)";
-      verdictTitle.textContent = "High Probability of Secondary Recovery Scam";
-      verdictTitle.style.color = "var(--crimson)";
-      verdictCopy.textContent =
-        "Stop all contact immediately. Do not pay any 'gas', 'tax', or 'unlock' fee, and never grant remote desktop access or share recovery phrases. Preserve all chat logs and wallet addresses for law enforcement.";
-    }
-  }
-
-  if (scamFlagsContainer) {
-    scamFlagsContainer.addEventListener("change", updateScamVerdict);
-  }
-  if (resetScamBtn) {
-    resetScamBtn.addEventListener("click", () => {
-      scamFlagsContainer.querySelectorAll('input[type="checkbox"]').forEach((b) => {
-        b.checked = false;
-      });
-      updateScamVerdict();
-    });
-  }
-
-  /* ========================================================================
-     5. GUIDED CONFIDENTIAL CASE INTAKE & TRACEABILITY TRIAGE
+     4. GUIDED CONFIDENTIAL CASE INTAKE & TRACEABILITY TRIAGE
      ======================================================================== */
   const intakeForm = document.getElementById("case-intake-form");
   const intakeConfirmation = document.getElementById("intake-confirmation");
