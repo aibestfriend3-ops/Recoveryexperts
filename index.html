@@ -1,0 +1,1112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Recovery Experts | Blockchain Forensics, Asset Tracing &amp; Expert Testimony</title>
+  <meta
+    name="description"
+    content="Independent blockchain forensics, multi-chain asset tracing, rapid freeze coordination, and court-admissible expert witness testimony for victims, law firms, enterprises, and public agencies."
+  />
+  <meta property="og:title" content="Recovery Experts | Blockchain Forensics &amp; Asset Tracing" />
+  <meta
+    property="og:description"
+    content="When digital assets are stolen, concealed, or disputed, we trace every cross-chain hop, attribute the records holder, and stand behind the evidence in court."
+  />
+  <meta property="og:type" content="website" />
+
+  <!-- Editorial & Forensic Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Top Anti-Scam & Rapid Incident Advisory Bar -->
+  <div class="advisory-bar" role="region" aria-label="Security advisory">
+    <div class="container advisory-bar__inner">
+      <div class="advisory-bar__left">
+        <span class="advisory-tag">Advisory</span>
+        <span>Lost crypto to a scam or suspicious recovery offer?</span>
+        <a href="#scam-check" class="advisory-link">Run the Recovery Offer Check</a>
+      </div>
+      <div class="advisory-bar__right">
+        <span>24/7 Incident Desk · 1-Business-Day Intake</span>
+        <button type="button" id="open-pgp-top" aria-haspopup="dialog">Verify PGP Key</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Primary Sticky Header -->
+  <header class="site-header" id="site-header">
+    <div class="container site-header__inner">
+      <a href="#top" class="brand" aria-label="Recovery Experts Home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+            <path d="M4 5H13.5C16.5376 5 19 7.46243 19 10.5C19 13.5376 16.5376 16 13.5 16H4V5Z" stroke="#C8A45D" stroke-width="1.6"/>
+            <path d="M4 16V20M13 16L19.5 20" stroke="#F4F3EE" stroke-width="1.6" stroke-linecap="square"/>
+            <circle cx="13.5" cy="10.5" r="1.75" fill="#C8A45D"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">Recovery Experts</span>
+          <span class="brand__sub">Blockchain Forensics</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#individuals">Investigations</a>
+        <a href="#organizations">Expert Witness</a>
+        <a href="#method">Method</a>
+        <a href="#practices">Practices</a>
+        <a href="#scam-check">Scam Check</a>
+        <a href="#team">People</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn--ghost btn--sm" id="open-portal-btn" aria-haspopup="dialog">
+          Client Portal
+        </button>
+        <a href="#open-case" class="btn btn--brass btn--sm" id="header-open-case-btn">
+          Open a Case
+        </a>
+      </div>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="square"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+      <div class="mobile-nav__links">
+        <a href="#individuals">Investigations</a>
+        <a href="#organizations">Expert Witness &amp; Organizations</a>
+        <a href="#method">Forensic Method</a>
+        <a href="#practices">Practices</a>
+        <a href="#scam-check">Check a Recovery Offer</a>
+        <a href="#team">Our Team</a>
+      </div>
+      <div class="mobile-nav__actions">
+        <button type="button" class="btn btn--secondary" id="mobile-portal-btn">Client Portal Preview</button>
+        <a href="#open-case" class="btn btn--brass">Open a Case</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ====================================================================
+         HERO — Editorial Authority + Live Interactive Forensic Trace Workbench
+         ==================================================================== -->
+    <section class="hero" id="top">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow">Blockchain Forensics · Asset Tracing · Expert Testimony</p>
+          <h1 class="display-title hero__title">
+            Follow every hop. <em>Name the custodian.</em> Stand behind it in court.
+          </h1>
+          <p class="hero__lead">
+            When digital assets are stolen, laundered across bridges, or concealed in litigation, we trace where the value went, identify the regulated entity holding the records, and deliver evidence built for law enforcement, counsel, and the witness box.
+          </p>
+
+          <div class="hero__cta-row">
+            <a href="#open-case" class="btn btn--brass btn--lg" id="hero-open-case">
+              Open a Confidential Case
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M13 5l7 7-7 7"/>
+              </svg>
+            </a>
+            <a href="#scam-check" class="btn btn--secondary btn--lg" id="hero-scam-check">
+              Verify a Recovery Offer
+            </a>
+          </div>
+
+          <div class="hero__quick-paths" aria-label="Direct audience paths">
+            <a href="#individuals" class="quick-path">
+              <span class="quick-path__label">For Individuals <span>&rarr;</span></span>
+              <span class="quick-path__sub">Scams, wallet drains, and police-ready reports.</span>
+            </a>
+            <a href="#organizations" class="quick-path">
+              <span class="quick-path__label">For Organizations <span>&rarr;</span></span>
+              <span class="quick-path__sub">Litigation, dissolution, hacks, and agency support.</span>
+            </a>
+            <a href="#open-case" class="quick-path">
+              <span class="quick-path__label">Rapid Freeze Desk <span>&rarr;</span></span>
+              <span class="quick-path__sub">Active exploit or live CEX deposit triage.</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Live Interactive Multi-Chain Forensic Workbench -->
+        <aside class="workbench" aria-label="Interactive illustrative forensic trace exhibit">
+          <div class="workbench__topbar">
+            <div class="workbench__title-group">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span class="workbench__docket" id="wb-docket">EXHIBIT B · RX-2026-041</span>
+              <span class="workbench__status" id="wb-status">Subpoena Ready</span>
+            </div>
+
+            <div class="workbench__tabs" role="tablist" aria-label="Exhibit view mode">
+              <button
+                type="button"
+                class="workbench__tab is-active"
+                role="tab"
+                aria-selected="true"
+                data-wb-view="trace"
+                id="tab-wb-trace"
+              >
+                Trace Graph
+              </button>
+              <button
+                type="button"
+                class="workbench__tab"
+                role="tab"
+                aria-selected="false"
+                data-wb-view="subpoena"
+                id="tab-wb-subpoena"
+              >
+                Subpoena Target
+              </button>
+              <button
+                type="button"
+                class="workbench__tab"
+                role="tab"
+                aria-selected="false"
+                data-wb-view="report"
+                id="tab-wb-report"
+              >
+                Court Exhibit
+              </button>
+            </div>
+          </div>
+
+          <!-- Selectable Illustrative Matters -->
+          <div class="workbench__cases" role="group" aria-label="Select illustrative forensic matter">
+            <button type="button" class="case-switch is-active" data-case-id="fraud" id="case-btn-fraud">
+              <span class="case-switch__code">RX-2026-041</span>
+              <span class="case-switch__label">Investment Fraud</span>
+              <span class="case-switch__meta">4.82 BTC &rarr; CEX KYC</span>
+            </button>
+            <button type="button" class="case-switch" data-case-id="exploit" id="case-btn-exploit">
+              <span class="case-switch__code">RX-2026-089</span>
+              <span class="case-switch__label">Treasury Exploit</span>
+              <span class="case-switch__meta">312.4 ETH &rarr; OTC Freeze</span>
+            </button>
+            <button type="button" class="case-switch" data-case-id="litigation" id="case-btn-litigation">
+              <span class="case-switch__code">RX-2026-114</span>
+              <span class="case-switch__label">Hidden Assets</span>
+              <span class="case-switch__meta">1.14M USDT &rarr; Court</span>
+            </button>
+          </div>
+
+          <!-- Dynamic Exhibit Stage -->
+          <div class="workbench__body" id="wb-body" aria-live="polite">
+            <!-- Hydrated by app.js -->
+          </div>
+
+          <div class="workbench__footer">
+            <span>Illustrative forensic work product · Anonymized ledger data</span>
+            <span id="wb-chains">BTC · ETH · TRON</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         INSTITUTIONAL CREDIBILITY LEDGER
+         ==================================================================== -->
+    <section class="metrics-strip" aria-label="Firm credentials">
+      <div class="container metrics-strip__grid">
+        <div class="metric-cell">
+          <div class="metric-cell__k">Established</div>
+          <div class="metric-cell__v">Since 2017</div>
+          <div class="metric-cell__sub">Independent blockchain forensics &amp; expert practice</div>
+        </div>
+        <div class="metric-cell">
+          <div class="metric-cell__k">Investigations</div>
+          <div class="metric-cell__v">4,200+ Matters</div>
+          <div class="metric-cell__sub">Across 45+ Layer-1, Layer-2 &amp; cross-chain bridges</div>
+        </div>
+        <div class="metric-cell">
+          <div class="metric-cell__k">Global Presence</div>
+          <div class="metric-cell__v">New York · London · Zurich · Singapore</div>
+          <div class="metric-cell__sub">Multi-jurisdictional subpoena &amp; liaison coverage</div>
+        </div>
+        <div class="metric-cell">
+          <div class="metric-cell__k">Response SLA</div>
+          <div class="metric-cell__v">&lt; 24 Hours</div>
+          <div class="metric-cell__sub">Same-day triage for active exploits &amp; live deposits</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         FOR INDIVIDUALS — Tracing, Live Monitoring & Honest Scope
+         ==================================================================== -->
+    <section class="section" id="individuals">
+      <div class="container split-grid">
+        <div class="reveal">
+          <p class="eyebrow">For Individuals &amp; Victims</p>
+          <h2 class="section-title">
+            Lost crypto to a scam, hack, or theft? <em>Start with facts, not promises.</em>
+          </h2>
+          <p class="lead">
+            Before any paid engagement begins, an investigator reviews your hashes and tells you plainly what the ledger can prove, where the assets sit, and what the work will cost.
+          </p>
+
+          <div class="honesty-callout">
+            <strong>Our integrity standard:</strong> Recovery can never be guaranteed. Anyone claiming they can "hack back" a scammer or unlock frozen funds for an upfront percentage is running a secondary recovery scam. We trace funds to regulated custodians so police, exchanges, and courts can act.
+          </div>
+
+          <ul class="service-list">
+            <li class="service-list__item">
+              <h3 class="service-list__title">End-to-End Tracing &amp; Live Watchlists</h3>
+              <p class="service-list__desc">
+                We follow peel chains, coin swaps, and cross-chain bridges to the centralized exchanges or OTC desks that hold identity records, then monitor dormant wallets for movement.
+              </p>
+            </li>
+            <li class="service-list__item">
+              <h3 class="service-list__title">Law-Enforcement-Ready Intelligence Reports</h3>
+              <p class="service-list__desc">
+                Structured forensic packages formatted for local police, FBI IC3, Secret Service, Action Fraud, or national cybercrime units—including exact subpoena targets and preservation templates.
+              </p>
+            </li>
+            <li class="service-list__item">
+              <h3 class="service-list__title">Support for Your Attorney &amp; Civil Recovery</h3>
+              <p class="service-list__desc">
+                When civil freezing orders (Norwich Pharmacal, TROs, or John Doe subpoenas) are pursued, we supply declarations, discovery specifications, and sworn expert testimony.
+              </p>
+            </li>
+          </ul>
+
+          <div class="hero__cta-row">
+            <a href="#open-case" class="btn btn--brass" data-preset-type="individual">Open an Individual Case</a>
+            <a href="#scam-check" class="btn btn--ghost">Check a Recovery Offer</a>
+          </div>
+
+          <div class="inline-links">
+            <button type="button" class="text-link" data-open-practice="investigations">Divorce &amp; estate tracing</button>
+            <button type="button" class="text-link" data-open-practice="investigations">Preservation letter standards</button>
+          </div>
+        </div>
+
+        <!-- Live Watchlist & Exchange Attribution Matrix -->
+        <div class="dossier-panel reveal" aria-label="Illustrative live wallet monitoring and attribution">
+          <div class="dossier-panel__head">
+            <span class="dossier-panel__label">
+              <span class="status-dot" aria-hidden="true"></span>
+              Wallet Watchlist · Live Telemetry
+            </span>
+            <button type="button" class="btn btn--ghost btn--sm" id="simulate-alert-btn">
+              Simulate Movement
+            </button>
+          </div>
+
+          <div class="dossier-panel__body">
+            <div class="event-feed" id="monitor-feed" aria-live="polite">
+              <div class="event-row">
+                <span class="event-row__time">02:14 UTC</span>
+                <span class="event-row__msg">Flagged consolidation address activated</span>
+                <span class="event-row__val">48.20 ETH</span>
+              </div>
+              <div class="event-row">
+                <span class="event-row__time">02:16 UTC</span>
+                <span class="event-row__msg">Deposit confirmed at Tier-1 Exchange hot wallet</span>
+                <span class="event-row__val">48.20 ETH</span>
+              </div>
+              <div class="event-row event-row--alert">
+                <span class="event-row__time">02:29 UTC</span>
+                <span class="event-row__msg">Emergency freeze &amp; preservation notice dispatched</span>
+                <span class="event-row__val">CONFIRMED</span>
+              </div>
+            </div>
+
+            <div class="trace-hint">
+              <span>SERVICES REACHED · 4 OF 4 CLASSIFIED</span>
+              <span>ACTIONABILITY MATRIX</span>
+            </div>
+
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Entity Class</th>
+                  <th>Holdings / Records</th>
+                  <th>Legal Leverage</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Centralized Exchange</td>
+                  <td><span class="badge-record">KYC · IP · Bank Rails</span></td>
+                  <td class="mono">Subpoena / Freeze</td>
+                </tr>
+                <tr>
+                  <td>Institutional OTC Desk</td>
+                  <td><span class="badge-record">Onboarding File · Wire</span></td>
+                  <td class="mono">Discovery / Notice</td>
+                </tr>
+                <tr>
+                  <td>Instant Swap Aggregator</td>
+                  <td><span class="badge-record--none badge-record">Logs Only (IP/Order)</span></td>
+                  <td class="mono">Pivot Upstream</td>
+                </tr>
+                <tr>
+                  <td>Cross-Chain Bridge</td>
+                  <td><span class="badge-record--none badge-record">On-Chain Contract</span></td>
+                  <td class="mono">Demix &amp; Follow</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         FOR ORGANIZATIONS — Law Firms, Enterprises & Agencies
+         ==================================================================== -->
+    <section class="section section--alt" id="organizations">
+      <div class="container split-grid split-grid--reverse">
+        <div class="reveal">
+          <p class="eyebrow">For Organizations &amp; Counsel</p>
+          <h2 class="section-title">
+            One forensic bench—from <em>first incident</em> to the witness box.
+          </h2>
+          <p class="lead">
+            Law firms, insolvency practitioners, funds, exchanges, and public agencies rely on us when complex digital-asset disputes must withstand hostile cross-examination.
+          </p>
+
+          <ul class="service-list">
+            <li class="service-list__item">
+              <h3 class="service-list__title">Expert Witness &amp; Litigation Strategy</h3>
+              <p class="service-list__desc">
+                Evidentiary roadmaps, tailored discovery and interrogatory drafting, Daubert-ready expert reports, and calm courtroom testimony across divorce, bankruptcy, estates, and commercial fraud.
+              </p>
+            </li>
+            <li class="service-list__item">
+              <h3 class="service-list__title">24/7 Protocol &amp; Corporate Incident Response</h3>
+              <p class="service-list__desc">
+                Immediate war-room tracing during hacks, insider drains, or ransomware events—coordinating exchange compliance desks and law enforcement within minutes.
+              </p>
+            </li>
+            <li class="service-list__item">
+              <h3 class="service-list__title">Source of Funds, Due Diligence &amp; AML</h3>
+              <p class="service-list__desc">
+                Independent provenance audits for private banks, family offices, M&amp;A teams, and exchanges evaluating high-value crypto wealth or counterparty exposure.
+              </p>
+            </li>
+            <li class="service-list__item">
+              <h3 class="service-list__title">Public Sector Support &amp; Investigator Training</h3>
+              <p class="service-list__desc">
+                Surge tracing capacity and hands-on forensic methodology training led by former federal cybercrime investigators and military intelligence analysts.
+              </p>
+            </li>
+          </ul>
+
+          <div class="hero__cta-row">
+            <a href="#open-case" class="btn btn--primary" data-preset-type="counsel">Retain Our Team</a>
+            <button type="button" class="btn btn--secondary" data-open-practice="expert-witness">
+              View Courtroom Standards
+            </button>
+          </div>
+        </div>
+
+        <!-- Illustrative Institutional Matter Dossier -->
+        <div class="dossier-panel reveal" aria-label="Illustrative litigation matter overview">
+          <div class="dossier-panel__head">
+            <span class="dossier-panel__label">MATTER RX-0194 · LITIGATION SUPPORT</span>
+            <span class="workbench__status">Active Discovery</span>
+          </div>
+
+          <div class="dossier-panel__body">
+            <div class="matter-meta-grid">
+              <div>
+                <span class="inspector-kv__k">Practice</span>
+                <span class="inspector-kv__v">Commercial Fraud &amp; Receivership</span>
+              </div>
+              <div>
+                <span class="inspector-kv__k">Retained By</span>
+                <span class="inspector-kv__v">Lead Counsel for Receiver</span>
+              </div>
+              <div>
+                <span class="inspector-kv__k">Ledgers Analyzed</span>
+                <span class="inspector-kv__v inspector-kv__v--mono">BTC · ETH · SOL · TRON · ARB</span>
+              </div>
+              <div>
+                <span class="inspector-kv__k">Deliverables</span>
+                <span class="inspector-kv__v">Subpoena Spec · Expert Report · Testimony</span>
+              </div>
+            </div>
+
+            <div class="trace-hint">
+              <span>ENGAGEMENT LIFECYCLE</span>
+              <span>PHASE 4 OF 5</span>
+            </div>
+            <div class="stage-bar" role="list" aria-label="Matter phases">
+              <div class="stage-step is-done" role="listitem">01 Scoped</div>
+              <div class="stage-step is-done" role="listitem">02 Discovery</div>
+              <div class="stage-step is-done" role="listitem">03 Tracing</div>
+              <div class="stage-step is-current" role="listitem">04 Report</div>
+              <div class="stage-step" role="listitem">05 Testimony</div>
+            </div>
+
+            <div class="paper-exhibit">
+              <div class="paper-exhibit__meta">
+                <span>EXPERT DECLARATION · COURT FILING</span>
+                <span>RULE 26(a)(2)(B) COMPLIANT</span>
+              </div>
+              <h3 class="paper-exhibit__title">
+                In re: Receivership Estate of Apex Digital Holdings — Cross-Chain Tracing of Diverted Treasury Reserves
+              </h3>
+              <p class="paper-exhibit__excerpt">
+                Reconciles 142 multi-hop transactions across Ethereum, Arbitrum, and Tron against subpoenaed exchange ledgers, establishing co-mingling ratios via lowest intermediate balance methodology (LIBR) and identifying three beneficial cash-out accounts.
+              </p>
+              <div class="paper-exhibit__tabs">
+                <span class="exhibit-pill">Exhibit A · Methodology</span>
+                <span class="exhibit-pill">Exhibit B · Flow Graph</span>
+                <span class="exhibit-pill">Exhibit C · CEX Reconciliation</span>
+                <span class="exhibit-pill">Exhibit D · LIBR Schedule</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         METHOD — Interactive 4-Step Forensic Pipeline ("How a Case Runs")
+         ==================================================================== -->
+    <section class="section" id="method">
+      <div class="container">
+        <p class="eyebrow">Methodology</p>
+        <h2 class="section-title">How a forensic case <em>runs.</em></h2>
+        <p class="lead">
+          Transparent scoping, reproducible on-chain analysis, verified attribution, and court-ready documentation—no black-box scores that collapse under cross-examination.
+        </p>
+
+        <div class="method-grid">
+          <div class="method-steps" role="tablist" aria-label="Forensic process steps">
+            <button type="button" class="method-step is-active" data-method-step="0" role="tab" aria-selected="true" id="method-btn-0">
+              <span class="method-step__num">01</span>
+              <div>
+                <h3 class="method-step__title">Confidential Intake &amp; Viability Review</h3>
+                <p class="method-step__subtitle">First substantive reply within one working day</p>
+                <p class="method-step__detail">
+                  You share transaction hashes, wallet addresses, and a chronology of events. A senior investigator evaluates on-chain traceability, outlines which questions the ledger can answer, and provides a fixed or capped budget before any work starts.
+                </p>
+              </div>
+            </button>
+
+            <button type="button" class="method-step" data-method-step="1" role="tab" aria-selected="false" id="method-btn-1">
+              <span class="method-step__num">02</span>
+              <div>
+                <h3 class="method-step__title">Multi-Chain Tracing &amp; Demixing</h3>
+                <p class="method-step__subtitle">Follow the value across hops, bridges, and swaps</p>
+                <p class="method-step__detail">
+                  We combine enterprise analytics clusters with manual heuristic verification—unwinding peel chains, UTXO change addresses, DeFi liquidity pools, and cross-chain bridges using court-tested accounting methods (FIFO / LIBR).
+                </p>
+              </div>
+            </button>
+
+            <button type="button" class="method-step" data-method-step="2" role="tab" aria-selected="false" id="method-btn-2">
+              <span class="method-step__num">03</span>
+              <div>
+                <h3 class="method-step__title">Custodian Attribution &amp; Freeze Action</h3>
+                <p class="method-step__subtitle">Pinpoint who holds the KYC, IP, and fiat records</p>
+                <p class="method-step__detail">
+                  We independently validate exchange deposit clusters, OTC desks, and payment processors—distinguishing high-leverage regulated entities from non-custodial routers so counsel or police serve the exact legal entity on the first attempt.
+                </p>
+              </div>
+            </button>
+
+            <button type="button" class="method-step" data-method-step="3" role="tab" aria-selected="false" id="method-btn-3">
+              <span class="method-step__num">04</span>
+              <div>
+                <h3 class="method-step__title">Admissible Evidence &amp; Testimony</h3>
+                <p class="method-step__subtitle">Built to be filed, verified, and defended in court</p>
+                <p class="method-step__detail">
+                  Every finding is documented with cryptographic hash tables, plain-English visual exhibits, and repeatable methodology appendices—ready for law enforcement referrals, asset-freeze hearings, or live expert testimony.
+                </p>
+              </div>
+            </button>
+          </div>
+
+          <!-- Dynamic Live Artifact for Selected Method Step -->
+          <div class="dossier-panel method-stage-view" id="method-stage" aria-live="polite">
+            <!-- Hydrated by app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         PRACTICES — 4 Specialized Practice Verticals
+         ==================================================================== -->
+    <section class="section section--alt" id="practices">
+      <div class="container">
+        <p class="eyebrow">Practices</p>
+        <h2 class="section-title">Who we <em>work with.</em></h2>
+        <p class="lead">
+          Each practice is staffed by specialists matched to the evidentiary standard and urgency of the engagement.
+        </p>
+
+        <div class="practices-grid">
+          <article class="practice-card reveal">
+            <div>
+              <div class="practice-card__audience">Individuals &amp; Victims</div>
+              <h3 class="practice-card__title">Investigations</h3>
+              <p class="practice-card__desc">
+                Asset tracing, live wallet monitoring, scam triage, and law-enforcement liaison—proportionately scoped to the size and facts of your loss.
+              </p>
+            </div>
+            <button type="button" class="practice-card__btn" data-open-practice="investigations" id="practice-btn-investigations">
+              Explore Practice <span>&rarr;</span>
+            </button>
+          </article>
+
+          <article class="practice-card reveal">
+            <div>
+              <div class="practice-card__audience">Law Firms &amp; Litigants</div>
+              <h3 class="practice-card__title">Expert Witness</h3>
+              <p class="practice-card__desc">
+                Discovery drafting, hidden-asset tracing, valuation reconciliation, court declarations, and testimony for civil, family, bankruptcy, and criminal counsel.
+              </p>
+            </div>
+            <button type="button" class="practice-card__btn" data-open-practice="expert-witness" id="practice-btn-expert">
+              Explore Practice <span>&rarr;</span>
+            </button>
+          </article>
+
+          <article class="practice-card reveal">
+            <div>
+              <div class="practice-card__audience">Exchanges, Funds &amp; Protocols</div>
+              <h3 class="practice-card__title">Corporate &amp; Cyber</h3>
+              <p class="practice-card__desc">
+                24/7 exploit response, treasury drain containment, AML / source-of-funds reviews, and security advisory for digital-asset institutions.
+              </p>
+            </div>
+            <button type="button" class="practice-card__btn" data-open-practice="business" id="practice-btn-business">
+              Explore Practice <span>&rarr;</span>
+            </button>
+          </article>
+
+          <article class="practice-card reveal">
+            <div>
+              <div class="practice-card__audience">Agencies &amp; Regulators</div>
+              <h3 class="practice-card__title">Public Sector</h3>
+              <p class="practice-card__desc">
+                Complex cross-chain case support, seizure preparation, and hands-on investigator training led by former federal agents and analysts.
+              </p>
+            </div>
+            <button type="button" class="practice-card__btn" data-open-practice="public-sector" id="practice-btn-public">
+              Explore Practice <span>&rarr;</span>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         INTERACTIVE SCAM DETECTOR — "Check a Recovery Offer"
+         ==================================================================== -->
+    <section class="section" id="scam-check">
+      <div class="container">
+        <p class="eyebrow">Victim Protection Tool</p>
+        <h2 class="section-title">
+          Been approached by a "crypto recovery" agent? <em>Check the offer first.</em>
+        </h2>
+        <p class="lead">
+          Secondary recovery scams target victims who have already lost funds. Select any traits present in an offer you received for an immediate forensic risk assessment.
+        </p>
+
+        <div class="scam-check-grid">
+          <div class="flag-list" id="scam-flags" role="group" aria-label="Recovery offer warning signs">
+            <label class="flag-item">
+              <input type="checkbox" value="35" data-flag-name="guaranteed" />
+              <span>
+                <span class="flag-item__title">Promises "100% guaranteed" or "instant" recovery</span>
+                <span class="flag-item__desc">No legitimate investigator, lawyer, or agency can guarantee recovery of stolen cryptocurrency.</span>
+              </span>
+            </label>
+
+            <label class="flag-item">
+              <input type="checkbox" value="40" data-flag-name="seed-or-remote" />
+              <span>
+                <span class="flag-item__title">Requests your seed phrase, private key, or remote desktop access (AnyDesk / TeamViewer)</span>
+                <span class="flag-item__desc">A forensic firm only ever needs public transaction hashes and wallet addresses—never private credentials.</span>
+              </span>
+            </label>
+
+            <label class="flag-item">
+              <input type="checkbox" value="35" data-flag-name="unlock-fee" />
+              <span>
+                <span class="flag-item__title">Claims your funds are "already located" and asks for a tax, gas, liquidity, or unlock deposit</span>
+                <span class="flag-item__desc">Classic advance-fee fraud. Real exchanges and courts never require you to send crypto to unlock seized funds.</span>
+              </span>
+            </label>
+
+            <label class="flag-item">
+              <input type="checkbox" value="30" data-flag-name="hack-back" />
+              <span>
+                <span class="flag-item__title">Claims to be an "ethical hacker" who will reverse blockchain transactions</span>
+                <span class="flag-item__desc">Confirmed blockchain transactions cannot be reversed by software or hackers—only via custodian freeze or legal order.</span>
+              </span>
+            </label>
+
+            <label class="flag-item">
+              <input type="checkbox" value="25" data-flag-name="dm-contact" />
+              <span>
+                <span class="flag-item__title">Contacted you unsolicited via Telegram, WhatsApp, Instagram, or X comments</span>
+                <span class="flag-item__desc">Reputable forensic practices never solicit victims in social media replies or encrypted chat apps.</span>
+              </span>
+            </label>
+
+            <label class="flag-item">
+              <input type="checkbox" value="25" data-flag-name="fake-domain" />
+              <span>
+                <span class="flag-item__title">Uses Gmail / ProtonMail or a lookalike domain instead of a verified corporate email</span>
+                <span class="flag-item__desc">Impersonators routinely clone real firm names while emailing from free or misspelled domains.</span>
+              </span>
+            </label>
+          </div>
+
+          <aside class="verdict-card" id="scam-verdict" aria-live="polite">
+            <div class="eyebrow" style="margin-bottom: 0.75rem;">Diagnostic Assessment</div>
+            <div class="verdict-meter" aria-hidden="true">
+              <div class="verdict-meter__fill" id="verdict-fill"></div>
+            </div>
+            <h3 class="verdict-level" id="verdict-title">Select any warning signs</h3>
+            <p class="verdict-copy" id="verdict-copy">
+              Check the items on the left that match messages, emails, or contracts you have received. We will evaluate the fraud likelihood and tell you what to do next.
+            </p>
+            <div class="hero__cta-row" style="margin-bottom: 0;">
+              <a href="#open-case" class="btn btn--brass btn--sm" id="verdict-cta">Speak With a Real Investigator</a>
+              <button type="button" class="btn btn--ghost btn--sm" id="reset-scam-check">Reset</button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         TEAM / LEADERSHIP & HEADQUARTERS ETHOS
+         ==================================================================== -->
+    <section class="section section--alt" id="team">
+      <div class="container">
+        <p class="eyebrow">Leadership &amp; Principals</p>
+        <h2 class="section-title">
+          Investigators from <em>law enforcement, intelligence,</em> and forensic science.
+        </h2>
+        <p class="lead">
+          Our bench combines former federal cybercrime investigators, military intelligence analysts, and testifying blockchain economists operating across time zones and languages.
+        </p>
+
+        <div class="team-grid">
+          <article class="leader-card reveal">
+            <div class="leader-card__media">
+              <img
+                src="assets/team-marcus-vance.jpg"
+                alt="Portrait of Marcus Vance, Managing Director of Investigations"
+                loading="lazy"
+              />
+            </div>
+            <div class="leader-card__body">
+              <h3 class="leader-card__name">Marcus Vance</h3>
+              <div class="leader-card__role">Managing Director · Investigations</div>
+              <p class="leader-card__bio">
+                Former federal financial-crimes task force investigator with 14 years leading cross-border asset forfeiture and complex cyber-fraud cases. Directs high-value victim investigations and agency referrals.
+              </p>
+              <div class="leader-tags">
+                <span class="leader-tag">Asset Forfeiture</span>
+                <span class="leader-tag">Law Enforcement Liaison</span>
+                <span class="leader-tag">Fraud Tracing</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="leader-card reveal">
+            <div class="leader-card__media">
+              <img
+                src="assets/team-elena-rostova.jpg"
+                alt="Portrait of Elena Rostova, Principal Forensic Analyst and Expert Witness"
+                loading="lazy"
+              />
+            </div>
+            <div class="leader-card__body">
+              <h3 class="leader-card__name">Elena Rostova</h3>
+              <div class="leader-card__role">Principal Analyst · Expert Testimony</div>
+              <p class="leader-card__bio">
+                M.S. Applied Mathematics; previously led forensic methodology at a Tier-1 blockchain intelligence firm. Qualified expert witness in federal, commercial, insolvency, and matrimonial proceedings.
+              </p>
+              <div class="leader-tags">
+                <span class="leader-tag">Expert Witness</span>
+                <span class="leader-tag">Civil Litigation</span>
+                <span class="leader-tag">Bankruptcy &amp; Estates</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="leader-card reveal">
+            <div class="leader-card__media">
+              <img
+                src="assets/team-david-chen.jpg"
+                alt="Portrait of David Chen, Head of Global Incident Response"
+                loading="lazy"
+              />
+            </div>
+            <div class="leader-card__body">
+              <h3 class="leader-card__name">David Chen</h3>
+              <div class="leader-card__role">Head of Global Incident Response</div>
+              <p class="leader-card__bio">
+                Former eight-year military signals and intelligence analyst specializing in DeFi exploit mechanics, cross-chain bridge demixing, and rapid exchange freeze coordination across APAC and EMEA.
+              </p>
+              <div class="leader-tags">
+                <span class="leader-tag">24/7 Incident Response</span>
+                <span class="leader-tag">DeFi &amp; Bridges</span>
+                <span class="leader-tag">APAC / EMEA</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Global Command Desks + 4 Operating Principles -->
+        <div class="hq-banner reveal">
+          <div class="hq-desks" aria-label="Global forensic offices and live desk status">
+            <div class="hq-desks__top">
+              <span class="dossier-panel__label">
+                <span class="status-dot" aria-hidden="true"></span>
+                Global Forensic Coverage · 4 Jurisdictions
+              </span>
+              <span class="mono" style="font-size: 0.7rem; color: var(--ink-muted);" id="utc-clock">UTC --:--</span>
+            </div>
+
+            <div class="hq-meridian" aria-hidden="true">
+              <svg viewBox="0 0 560 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M20 112 Q165 24 310 78 T540 58" stroke="hsla(39, 46%, 58%, 0.42)" stroke-width="1.25" stroke-dasharray="3 4"/>
+                <path d="M20 82 Q240 132 540 94" stroke="hsla(40, 22%, 94%, 0.14)" stroke-width="1"/>
+                <circle cx="96" cy="86" r="4.5" fill="#C8A45D"/>
+                <circle cx="96" cy="86" r="10" stroke="hsla(39, 46%, 58%, 0.32)" stroke-width="1"/>
+                <circle cx="248" cy="61" r="4.5" fill="#C8A45D"/>
+                <circle cx="248" cy="61" r="10" stroke="hsla(39, 46%, 58%, 0.32)" stroke-width="1"/>
+                <circle cx="302" cy="74" r="4.5" fill="#F4F3EE"/>
+                <circle cx="468" cy="70" r="4.5" fill="#34B887"/>
+                <circle cx="468" cy="70" r="10" stroke="hsla(158, 55%, 46%, 0.34)" stroke-width="1"/>
+                <text x="96" y="114" fill="hsla(40, 22%, 94%, 0.78)" font-family="JetBrains Mono, monospace" font-size="10" text-anchor="middle">NEW YORK</text>
+                <text x="248" y="42" fill="hsla(40, 22%, 94%, 0.78)" font-family="JetBrains Mono, monospace" font-size="10" text-anchor="middle">LONDON</text>
+                <text x="302" y="102" fill="hsla(40, 22%, 94%, 0.65)" font-family="JetBrains Mono, monospace" font-size="10" text-anchor="middle">ZURICH</text>
+                <text x="468" y="98" fill="hsla(158, 55%, 46%, 0.9)" font-family="JetBrains Mono, monospace" font-size="10" text-anchor="middle">SINGAPORE</text>
+              </svg>
+            </div>
+
+            <div class="desk-grid" id="global-desks-grid">
+              <div class="desk-card" data-tz="America/New_York">
+                <span class="desk-card__city">New York</span>
+                <span class="desk-card__time mono">--:--</span>
+                <span class="desk-card__role">US Litigation &amp; FBI IC3</span>
+              </div>
+              <div class="desk-card" data-tz="Europe/London">
+                <span class="desk-card__city">London</span>
+                <span class="desk-card__time mono">--:--</span>
+                <span class="desk-card__role">High Court &amp; EMEA</span>
+              </div>
+              <div class="desk-card" data-tz="Europe/Zurich">
+                <span class="desk-card__city">Zurich</span>
+                <span class="desk-card__time mono">--:--</span>
+                <span class="desk-card__role">Private Banks &amp; SoF</span>
+              </div>
+              <div class="desk-card" data-tz="Asia/Singapore">
+                <span class="desk-card__city">Singapore</span>
+                <span class="desk-card__time mono">--:--</span>
+                <span class="desk-card__role">APAC Exchange Desk</span>
+              </div>
+            </div>
+          </div>
+          <div class="hq-banner__content">
+            <p class="eyebrow" style="margin-bottom: 0.75rem;">Operating Ethos</p>
+            <h3 class="section-title" style="font-size: clamp(1.75rem, 2.7vw, 2.35rem); margin-bottom: 0.5rem;">
+              Disciplined forensics, <em>never volume sales.</em>
+            </h3>
+            <div class="principles-grid">
+              <div class="principle-item">
+                <h4>Case First</h4>
+                <p>Every inquiry is reviewed by an actual investigator—never a commissioned salesperson.</p>
+              </div>
+              <div class="principle-item">
+                <h4>Proportionate Scope</h4>
+                <p>Budget and deliverables are calibrated to what is at stake and capped upfront.</p>
+              </div>
+              <div class="principle-item">
+                <h4>Tool-Agnostic Rigor</h4>
+                <p>Findings are verified across multiple analytics engines and direct node data.</p>
+              </div>
+              <div class="principle-item">
+                <h4>Strict Confidentiality</h4>
+                <p>NDAs, counsel-privileged engagements, and PGP-encrypted channels by default.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         OPEN A CASE — Guided Confidential Intake & Traceability Triage
+         ==================================================================== -->
+    <section class="section" id="open-case">
+      <div class="container intake-grid">
+        <div class="reveal">
+          <p class="eyebrow">Confidential Intake</p>
+          <h2 class="section-title">
+            Open a case. <em>We reply within one working day.</em>
+          </h2>
+          <p class="lead">
+            Tell us what happened and what you need established. Complete details allow our investigators to run a preliminary on-chain viability check before our first call.
+          </p>
+
+          <div class="checklist-box">
+            <h3>What to Prepare (Prioritized Intake)</h3>
+            <ul>
+              <li>Transaction IDs (hashes) of outbound transfers or disputed flows</li>
+              <li>Originating wallet addresses and destination deposit addresses</li>
+              <li>Approximate asset amount, token type, and incident date</li>
+              <li>Your country of residence / jurisdiction of the matter</li>
+              <li>Retained counsel, court name, and docket number (if litigation is open)</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="intake-form-card reveal">
+          <form id="case-intake-form" novalidate>
+            <div class="intake-type-tabs" role="radiogroup" aria-label="Engagement category">
+              <button type="button" class="intake-type-btn is-active" data-intake-type="individual">Individual</button>
+              <button type="button" class="intake-type-btn" data-intake-type="counsel">Law Firm</button>
+              <button type="button" class="intake-type-btn" data-intake-type="enterprise">Business</button>
+              <button type="button" class="intake-type-btn" data-intake-type="agency">Public Sector</button>
+            </div>
+
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="intake-name">Full Name or Counsel Name *</label>
+                <input type="text" id="intake-name" name="name" placeholder="e.g., Jordan Mercer, Esq." required />
+              </div>
+
+              <div class="form-field">
+                <label for="intake-email">Direct Email *</label>
+                <input type="email" id="intake-email" name="email" placeholder="name@domain.com" required />
+              </div>
+
+              <div class="form-field">
+                <label for="intake-chain">Primary Blockchain</label>
+                <select id="intake-chain" name="chain">
+                  <option value="BTC">Bitcoin (BTC)</option>
+                  <option value="ETH">Ethereum / ERC-20 (ETH / USDT / USDC)</option>
+                  <option value="TRON">Tron (TRC-20 USDT)</option>
+                  <option value="SOL">Solana (SOL)</option>
+                  <option value="MULTI">Multi-Chain / Cross-Chain Bridge</option>
+                  <option value="OTHER">Other Ledger</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="intake-amount">Estimated Value at Stake (USD)</label>
+                <select id="intake-amount" name="amount">
+                  <option value="under-25k">Under $25,000</option>
+                  <option value="25k-100k">$25,000 – $100,000</option>
+                  <option value="100k-500k" selected>$100,000 – $500,000</option>
+                  <option value="500k-2m">$500,000 – $2,000,000</option>
+                  <option value="over-2m">Over $2,000,000</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="intake-timing">When Did Movement Occur?</label>
+                <select id="intake-timing" name="timing">
+                  <option value="live">Active / Within Last 48 Hours (Urgent)</option>
+                  <option value="recent" selected>Within Last 30 Days</option>
+                  <option value="months">1 – 12 Months Ago</option>
+                  <option value="historic">Over 1 Year Ago / Litigation Discovery</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="intake-jurisdiction">Jurisdiction / Country</label>
+                <input type="text" id="intake-jurisdiction" name="jurisdiction" placeholder="e.g., United States · New York" />
+              </div>
+
+              <div class="form-field form-field--full">
+                <label for="intake-hash">Sample Transaction Hash or Wallet Address (Optional)</label>
+                <input
+                  type="text"
+                  id="intake-hash"
+                  name="hash"
+                  class="mono"
+                  placeholder="0x... or bc1q... or TXID (never paste seed phrases or private keys)"
+                />
+              </div>
+
+              <div class="form-field form-field--full">
+                <label for="intake-summary">Brief Matter Summary *</label>
+                <textarea
+                  id="intake-summary"
+                  name="summary"
+                  rows="4"
+                  placeholder="Describe how the loss or dispute occurred, platforms or counterparties involved, and whether police or counsel are engaged."
+                  required
+                ></textarea>
+              </div>
+            </div>
+
+            <!-- Live Preliminary Triage Readout -->
+            <div class="triage-preview" aria-live="polite">
+              <div>
+                <div class="triage-score__label">Preliminary Intake Priority</div>
+                <div class="triage-score__val" id="triage-label">High Traceability · Standard 24h Review</div>
+              </div>
+              <span class="mono" style="font-size: 0.72rem; color: var(--ink-muted);" id="triage-note">
+                Public ledger + verifiable hash priority
+              </span>
+            </div>
+
+            <div class="form-actions">
+              <span class="form-note">Protected by strict confidentiality. Zero obligation.</span>
+              <button type="submit" class="btn btn--brass btn--lg" id="intake-submit-btn">
+                Generate &amp; Submit Case Dossier
+              </button>
+            </div>
+          </form>
+
+          <!-- Confirmation + Structured Dossier Export -->
+          <div class="intake-confirmation" id="intake-confirmation" aria-live="polite">
+            <p class="eyebrow" style="margin-bottom: 0.5rem;">Intake Dossier Prepared</p>
+            <h3 style="font-family: var(--font-serif); font-size: 1.75rem; margin: 0 0 0.5rem;">
+              Reference <span class="mono" id="conf-ref">RX-2026-8412</span> logged for review.
+            </h3>
+            <p style="font-size: 0.88rem; color: var(--ink-secondary); margin: 0;">
+              Your structured intake brief has been compiled below. Copy or download it for your counsel or encrypted dispatch to <strong>intake@recoveryexperts.io</strong>.
+            </p>
+            <pre id="conf-brief"></pre>
+            <div class="hero__cta-row" style="margin-bottom: 0;">
+              <button type="button" class="btn btn--primary btn--sm" id="copy-brief-btn">Copy Dossier</button>
+              <button type="button" class="btn btn--secondary btn--sm" id="download-brief-btn">Download .txt</button>
+              <button type="button" class="btn btn--ghost btn--sm" id="new-intake-btn">Edit / New Case</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====================================================================
+       FOOTER & ANTI-IMPERSONATION NOTICE
+       ==================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#top" class="brand" style="margin-bottom: 1rem;">
+            <span class="brand__mark" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <path d="M4 5H13.5C16.5376 5 19 7.46243 19 10.5C19 13.5376 16.5376 16 13.5 16H4V5Z" stroke="#C8A45D" stroke-width="1.6"/>
+                <path d="M4 16V20M13 16L19.5 20" stroke="#F4F3EE" stroke-width="1.6" stroke-linecap="square"/>
+                <circle cx="13.5" cy="10.5" r="1.75" fill="#C8A45D"/>
+              </svg>
+            </span>
+            <span class="brand__text">
+              <span class="brand__name">Recovery Experts</span>
+              <span class="brand__sub">Blockchain Forensics</span>
+            </span>
+          </a>
+          <p style="font-size: 0.88rem; color: var(--ink-secondary); max-width: 38ch; line-height: 1.65;">
+            Independent blockchain forensics, cross-chain asset tracing, and courtroom expert testimony serving victims, counsel, crypto institutions, and public agencies worldwide since 2017.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Practices</h4>
+          <ul>
+            <li><button type="button" data-open-practice="investigations">Investigations</button></li>
+            <li><button type="button" data-open-practice="expert-witness">Expert Witness</button></li>
+            <li><button type="button" data-open-practice="business">Corporate &amp; Cyber</button></li>
+            <li><button type="button" data-open-practice="public-sector">Public Sector</button></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Firm &amp; Tools</h4>
+          <ul>
+            <li><a href="#method">Forensic Methodology</a></li>
+            <li><a href="#scam-check">Check a Recovery Offer</a></li>
+            <li><a href="#team">Leadership</a></li>
+            <li><button type="button" id="footer-portal-btn">Client Portal</button></li>
+            <li><button type="button" id="footer-pgp-btn">PGP Public Key</button></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Offices</h4>
+          <div class="office-item">
+            <strong>New York</strong>
+            <span>United States · Americas</span>
+          </div>
+          <div class="office-item">
+            <strong>London &amp; Zurich</strong>
+            <span>United Kingdom &amp; Europe</span>
+          </div>
+          <div class="office-item">
+            <strong>Singapore</strong>
+            <span>Asia-Pacific</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="impersonation-notice">
+        <span>
+          <strong>Beware impersonation scams:</strong> Recovery Experts only communicates from verified addresses ending in <span class="mono">@recoveryexperts.io</span>. We never ask for seed phrases, never contact victims unsolicited on Telegram, and never guarantee recovery.
+        </span>
+        <button type="button" class="btn btn--ghost btn--sm" id="footer-verify-btn">Verify Domain &amp; PGP</button>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="current-year">2026</span> Recovery Experts LLC. All rights reserved.</span>
+        <span class="mono">intake@recoveryexperts.io · Confidential &amp; Independent</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ====================================================================
+       UNIVERSAL MODAL DIALOG (Practice Dossiers, Client Portal, PGP Key)
+       ==================================================================== -->
+  <div class="modal-backdrop" id="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p class="eyebrow" id="modal-eyebrow" style="margin-bottom: 0.35rem;">Practice Dossier</p>
+          <h2 id="modal-title" style="font-family: var(--font-serif); font-size: 1.9rem; margin: 0; line-height: 1.1;"></h2>
+        </div>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close dialog">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 6L6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
