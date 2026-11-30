@@ -1,6 +1,6 @@
-# Recovery Experts — Blockchain Forensics & Asset Tracing
+# BloomSec — Blockchain Forensics & Asset Tracing (`bloomsec.org`)
 
-Production-ready static web application for an independent blockchain forensics, cross-chain asset tracing, and expert witness practice. Built with zero framework bloat (semantic HTML5, Vanilla CSS design system, and Vanilla JavaScript).
+Production-ready static web application for **BloomSec**, an independent blockchain forensics, cross-chain asset tracing, and expert witness practice. Built with zero framework bloat (semantic HTML5, Vanilla CSS design system, and Vanilla JavaScript).
 
 ## Key Features
 - **Interactive Multi-Chain Forensic Workbench**: Explore three anonymized case exhibits (Investment Fraud, Protocol Treasury Exploit, Hidden Assets in Litigation), inspect individual on-chain hops, review subpoena-recoverable records, and preview archival court exhibits.

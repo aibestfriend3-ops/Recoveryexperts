@@ -1,5 +1,5 @@
 /* ==========================================================================
-   RECOVERY EXPERTS — Interactive Forensic Workbench & Application Logic
+   BLOOMSEC — Interactive Forensic Workbench & Application Logic
    Zero external dependencies. Easily customizable via FIRM_CONFIG below.
    ========================================================================== */
 
@@ -8,9 +8,10 @@
 
   // Easy brand & contact customization point
   const FIRM_CONFIG = {
-    name: "Recovery Experts",
-    email: "intake@recoveryexperts.io",
-    domain: "@recoveryexperts.io",
+    name: "BloomSec",
+    email: "intake@bloomsec.org",
+    domain: "@bloomsec.org",
+    website: "https://bloomsec.org",
     pgpFingerprint: "9F4A 21C8 E7B0 6D31 440C  A819 3F2E 7C10 5B91 E402"
   };
 
@@ -19,7 +20,7 @@
      ======================================================================== */
   const FORENSIC_CASES = {
     fraud: {
-      docket: "EXHIBIT B · RX-2026-041",
+      docket: "EXHIBIT B · BS-2026-041",
       status: "Subpoena Ready",
       chains: "BTC · ETH · TRON",
       summary: "Long-con investment fraud ('pig butchering') traced across 14 peel-chain hops and a cross-chain bridge to a Tier-1 centralized exchange deposit cluster.",
@@ -108,14 +109,14 @@
       report: {
         filing: "LAW ENFORCEMENT REFERRAL & CIVIL FREEZE DECLARATION",
         standard: "FRE 702 / DAUBERT READY",
-        title: "Forensic Tracing of Misappropriated Digital Assets — Victim Matter RX-2026-041",
+        title: "Forensic Tracing of Misappropriated Digital Assets — Victim Matter BS-2026-041",
         excerpt: "Establishes an unbroken, cryptographically verifiable chain of custody from the complainant's self-custodied Bitcoin wallet across 14 peel hops, one cross-chain bridge, and an instant swap router into a user-assigned centralized exchange deposit address holding KYC records.",
         exhibits: ["Ex. A · Hash Table", "Ex. B · Visual Flow", "Ex. C · Bridge Pairing", "Ex. D · VASP Attribution", "Ex. E · Preservation Draft"]
       }
     },
 
     exploit: {
-      docket: "EXHIBIT A · RX-2026-089",
+      docket: "EXHIBIT A · BS-2026-089",
       status: "Freeze Confirmed",
       chains: "ETH · ARB · SOL",
       summary: "Corporate treasury private-key compromise tracked in real time; emergency compliance freeze secured at an institutional OTC liquidity desk in 19 minutes.",
@@ -198,7 +199,7 @@
     },
 
     litigation: {
-      docket: "EXHIBIT C · RX-2026-114",
+      docket: "EXHIBIT C · BS-2026-114",
       status: "Filed in Court",
       chains: "BTC · ETH · SOL",
       summary: "Undisclosed digital assets uncovered during high-net-worth marital dissolution via exchange discovery reconciliation and cold-vault clustering.",
@@ -721,7 +722,7 @@
       const timing = document.getElementById("intake-timing").selectedOptions[0].textContent;
       const jurisdiction = document.getElementById("intake-jurisdiction").value.trim() || "Not specified";
       const hash = document.getElementById("intake-hash").value.trim() || "Pending submission";
-      const refNum = `RX-2026-${Math.floor(1000 + Math.random() * 9000)}`;
+      const refNum = `BS-2026-${Math.floor(1000 + Math.random() * 9000)}`;
 
       const briefText = [
         `CONFIDENTIAL FORENSIC INTAKE DOSSIER — ${FIRM_CONFIG.name.toUpperCase()}`,
@@ -919,7 +920,7 @@
         <div class="matter-meta-grid" style="margin-bottom: 1.25rem;">
           <div>
             <span class="inspector-kv__k">Illustrative Active Matter</span>
-            <span class="inspector-kv__v inspector-kv__v--mono">RX-2026-0194 · Active Discovery</span>
+            <span class="inspector-kv__v inspector-kv__v--mono">BS-2026-0194 · Active Discovery</span>
           </div>
           <div>
             <span class="inspector-kv__k">Chain-of-Custody Seal</span>
@@ -930,7 +931,7 @@
         <form id="portal-login-form" style="display: grid; gap: 0.9rem;">
           <div class="form-field">
             <label for="portal-docket">Matter Docket ID</label>
-            <input type="text" id="portal-docket" class="mono" placeholder="e.g., RX-2026-0194" required />
+            <input type="text" id="portal-docket" class="mono" placeholder="e.g., BS-2026-0194" required />
           </div>
           <div class="form-field">
             <label for="portal-email">Authorized Counsel / Client Email</label>
@@ -975,7 +976,7 @@
             ${FIRM_CONFIG.pgpFingerprint}
           </div>
           <div class="mono" style="font-size: 0.72rem; color: var(--ink-muted); margin-top: 0.5rem;">
-            UID: Recovery Experts Intake Desk &lt;${FIRM_CONFIG.email}&gt; · RSA-4096
+            UID: ${FIRM_CONFIG.name} Intake Desk &lt;${FIRM_CONFIG.email}&gt; · RSA-4096
           </div>
         </div>
         <button type="button" class="btn btn--secondary btn--sm" id="copy-pgp-fp">Copy Fingerprint</button>
